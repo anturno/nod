@@ -8,9 +8,9 @@
     "og": "bun og/render.ts"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.3",
-    "marked": "^18.0.13",
-    "serve": "^14.2.6",
-    "tailwindcss": "^4.3.3"
+    "@tailwindcss/cli": "^4.3.5",
+    "marked": "^18.4.2",
+    "serve": "^14.2.8",
+    "tailwindcss": "^4.3.5"
   }
 }
